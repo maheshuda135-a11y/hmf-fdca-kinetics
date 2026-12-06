@@ -1,0 +1,170 @@
+{
+  "data": "SYNTHETIC (model + 3 % rel. + 0.5 mM abs. noise, seed 42)",
+  "fit": {
+    "dof": 168,
+    "R2": {
+      "HMF": 0.9992234129231583,
+      "HMFCA": 0.9973994755390784,
+      "DFF": 0.7631767938755123,
+      "FFCA": 0.9901859223879422,
+      "FDCA": 0.9977854513061802
+    },
+    "chi2_per_dof": 0.6731624000641221
+  },
+  "parameters": [
+    {
+      "reaction": "HMF->HMFCA",
+      "k_ref_fit_1_per_min": 0.2010791867030416,
+      "k_ref_ci95": 0.004732067738796964,
+      "k_ref_true": 0.2,
+      "Ea_fit_kJ_mol": 46.02358120863741,
+      "Ea_ci95_kJ_mol": 1.386801187304783,
+      "Ea_true_kJ_mol": 45.0
+    },
+    {
+      "reaction": "HMF->DFF",
+      "k_ref_fit_1_per_min": 0.019829549741707277,
+      "k_ref_ci95": 0.0016556157458443507,
+      "k_ref_true": 0.02,
+      "Ea_fit_kJ_mol": 53.89460284286,
+      "Ea_ci95_kJ_mol": 5.180910801663944,
+      "Ea_true_kJ_mol": 55.0
+    },
+    {
+      "reaction": "HMFCA->FFCA",
+      "k_ref_fit_1_per_min": 0.01505514904744867,
+      "k_ref_ci95": 0.00024552228546416036,
+      "k_ref_true": 0.015,
+      "Ea_fit_kJ_mol": 69.48585244779166,
+      "Ea_ci95_kJ_mol": 1.1255394727584078,
+      "Ea_true_kJ_mol": 70.0
+    },
+    {
+      "reaction": "DFF->FFCA",
+      "k_ref_fit_1_per_min": 0.28684735607392453,
+      "k_ref_ci95": 0.04383771449751501,
+      "k_ref_true": 0.3,
+      "Ea_fit_kJ_mol": 36.84763733219677,
+      "Ea_ci95_kJ_mol": 9.996378111491111,
+      "Ea_true_kJ_mol": 40.0
+    },
+    {
+      "reaction": "FFCA->FDCA",
+      "k_ref_fit_1_per_min": 0.08047316794359137,
+      "k_ref_ci95": 0.0019961885322963813,
+      "k_ref_true": 0.08,
+      "Ea_fit_kJ_mol": 49.585877730232134,
+      "Ea_ci95_kJ_mol": 1.6119130261190264,
+      "Ea_true_kJ_mol": 50.0
+    },
+    {
+      "reaction": "HMF->HUM",
+      "k_ref_fit_1_per_min": 0.011517226689847717,
+      "k_ref_ci95": 0.0020893446287261652,
+      "k_ref_true": 0.01,
+      "Ea_fit_kJ_mol": 87.88005549283533,
+      "Ea_ci95_kJ_mol": 11.182743944605502,
+      "Ea_true_kJ_mol": 95.0
+    }
+  ],
+  "design_basis": {
+    "Q_m3_h": 1.0,
+    "C_HMF0_molL": 0.1,
+    "T_C": 85.0,
+    "target_FDCA_yield": 0.9
+  },
+  "reactor_design": {
+    "PFR": {
+      "tau_min": 160.13681203146538,
+      "V_m3": 2.66894686719109
+    },
+    "1xCSTR": {
+      "tau_min": 1273.618708022157,
+      "V_m3": 21.226978467035952
+    },
+    "2xCSTR": {
+      "tau_min": 413.31605866115143,
+      "V_m3": 6.888600977685857
+    },
+    "3xCSTR": {
+      "tau_min": 294.5071413415131,
+      "V_m3": 4.908452355691884
+    },
+    "4xCSTR": {
+      "tau_min": 250.62570688251853,
+      "V_m3": 4.177095114708642
+    },
+    "6xCSTR": {
+      "tau_min": 214.5286509474015,
+      "V_m3": 3.575477515790025
+    },
+    "8xCSTR": {
+      "tau_min": 198.9321976792374,
+      "V_m3": 3.31553662798729
+    },
+    "10xCSTR": {
+      "tau_min": 190.2665653651581,
+      "V_m3": 3.171109422752635
+    },
+    "15xCSTR": {
+      "tau_min": 179.4560332392873,
+      "V_m3": 2.990933887321455
+    },
+    "20xCSTR": {
+      "tau_min": 174.35033956882378,
+      "V_m3": 2.90583899281373
+    }
+  },
+  "temperature_optimum_PFR": {
+    "tau_60_min": {
+      "T_opt_C": 105.67696491799262,
+      "FDCA_yield": 0.8674110626684747
+    },
+    "tau_120_min": {
+      "T_opt_C": 95.271189644978,
+      "FDCA_yield": 0.9051003797445181
+    },
+    "tau_240_min": {
+      "T_opt_C": 85.43109005868098,
+      "FDCA_yield": 0.9328654419483652
+    }
+  },
+  "monte_carlo_PFR_volume_m3": {
+    "median": 2.6617975769122655,
+    "p5": 2.5420277230814934,
+    "p95": 2.837128538849948,
+    "n_valid": 300,
+    "n_total": 300
+  },
+  "volume_vs_temperature": {
+    "PFR": {
+      "T_min_volume_C": 97.5,
+      "V_min_m3": 1.8044054871956567,
+      "unreachable_above_C": 102.5
+    },
+    "CSTR": {
+      "T_min_volume_C": 87.5,
+      "V_min_m3": 21.164835390428568,
+      "unreachable_above_C": 102.5
+    },
+    "3 CSTRs in series": {
+      "T_min_volume_C": 92.5,
+      "V_min_m3": 4.0686309223707795,
+      "unreachable_above_C": 102.5
+    }
+  },
+  "carbon_balance": {
+    "60C": {
+      "measured_carbon_balance_at_300min": 1.0005775258515315,
+      "model_humin_yield": 0.021960716277913777
+    },
+    "80C": {
+      "measured_carbon_balance_at_300min": 0.9289534026948172,
+      "model_humin_yield": 0.04955223820317427
+    },
+    "100C": {
+      "measured_carbon_balance_at_300min": 0.886692718466425,
+      "model_humin_yield": 0.09942779300140143
+    }
+  }
+}
