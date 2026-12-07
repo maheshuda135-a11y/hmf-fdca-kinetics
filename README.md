@@ -38,6 +38,10 @@ python run_all.py        # writes results/*.png, parameters.csv, summary.json (~
 | 3 CSTRs in series | 295 min | 4.9 m³ |
 | 6 CSTRs in series | 215 min | 3.6 m³ |
 
+![Batch fit](results/fig1_fit_profiles.png)
+
+![Reactor volume vs number of tanks](results/fig5_volume_vs_tanks.png)
+
 ## Structure
 
 ```
